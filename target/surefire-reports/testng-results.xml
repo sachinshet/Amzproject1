@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Account and List is successful]]>
+    </line>
+    <line>
+      <![CDATA[Click on signin is successful]]>
+    </line>
+    <line>
+      <![CDATA[Email id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Password id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Login is successfully Done]]>
+    </line>
+    <line>
+      <![CDATA[TestCase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Account and List is successful]]>
+    </line>
+    <line>
+      <![CDATA[Click on signin is successful]]>
+    </line>
+    <line>
+      <![CDATA[Email id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Password id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Login is successfully Done]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Account and List is successful]]>
+    </line>
+    <line>
+      <![CDATA[Click on signout is successful]]>
+    </line>
+    <line>
+      <![CDATA[TestCase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Account and List is successful]]>
+    </line>
+    <line>
+      <![CDATA[Click on signin is successful]]>
+    </line>
+    <line>
+      <![CDATA[Email id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Password id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Login is successfully Done]]>
+    </line>
+    <line>
+      <![CDATA[TestCase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Account and List is successful]]>
+    </line>
+    <line>
+      <![CDATA[Click on signin is successful]]>
+    </line>
+    <line>
+      <![CDATA[Email id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Password id is successfully Entered]]>
+    </line>
+    <line>
+      <![CDATA[Login is successfully Done]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on Account and List is successful]]>
+    </line>
+    <line>
+      <![CDATA[Click on signout is successful]]>
+    </line>
+    <line>
+      <![CDATA[TestCase is pass]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-07-24T19:13:51 IST" name="Testing Smoke Scenario" finished-at="2026-07-24T19:15:25 IST" duration-ms="93933">
+    <groups>
+    </groups>
+    <test started-at="2026-07-24T19:13:51 IST" name="Chrome Test" finished-at="2026-07-24T19:14:38 IST" duration-ms="46460">
+      <class name="package3.EcommerceApplication.TC2_LoginToAmazonAndLogout">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@6ae5aa72]" started-at="2026-07-24T19:14:06 IST" name="launch" finished-at="2026-07-24T19:14:09 IST" duration-ms="3767" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredLogout()[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@6ae5aa72]" started-at="2026-07-24T19:14:09 IST" name="withValidCredLogout" finished-at="2026-07-24T19:14:26 IST" duration-ms="16131" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Account and List is successful]]>
+            </line>
+            <line>
+              <![CDATA[Click on signin is successful]]>
+            </line>
+            <line>
+              <![CDATA[Email id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Password id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Login is successfully Done]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Account and List is successful]]>
+            </line>
+            <line>
+              <![CDATA[Click on signout is successful]]>
+            </line>
+            <line>
+              <![CDATA[TestCase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredLogout -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@6ae5aa72]" started-at="2026-07-24T19:14:26 IST" name="quit" finished-at="2026-07-24T19:14:29 IST" duration-ms="3506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC2_LoginToAmazonAndLogout -->
+      <class name="package3.EcommerceApplication.TC1_LoginToAmazon">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@59fd97a8]" started-at="2026-07-24T19:13:51 IST" name="launch" finished-at="2026-07-24T19:13:56 IST" duration-ms="4346" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCred()[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@59fd97a8]" started-at="2026-07-24T19:13:56 IST" name="withValidCred" finished-at="2026-07-24T19:14:03 IST" duration-ms="7385" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Account and List is successful]]>
+            </line>
+            <line>
+              <![CDATA[Click on signin is successful]]>
+            </line>
+            <line>
+              <![CDATA[Email id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Password id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Login is successfully Done]]>
+            </line>
+            <line>
+              <![CDATA[TestCase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCred -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@59fd97a8]" started-at="2026-07-24T19:14:04 IST" name="quit" finished-at="2026-07-24T19:14:06 IST" duration-ms="2152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC1_LoginToAmazon -->
+      <class name="package3.EcommerceApplication.TC3_LoginSearching">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@222545dc]" started-at="2026-07-24T19:14:29 IST" name="launch" finished-at="2026-07-24T19:14:35 IST" duration-ms="5600" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredSearching()[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@222545dc]" started-at="2026-07-24T19:14:35 IST" name="withValidCredSearching" finished-at="2026-07-24T19:14:35 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredSearching -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@222545dc]" started-at="2026-07-24T19:14:36 IST" name="quit" finished-at="2026-07-24T19:14:38 IST" duration-ms="2169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC3_LoginSearching -->
+    </test> <!-- Chrome Test -->
+    <test started-at="2026-07-24T19:14:38 IST" name="Edge Test" finished-at="2026-07-24T19:15:25 IST" duration-ms="47442">
+      <class name="package3.EcommerceApplication.TC2_LoginToAmazonAndLogout">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@145f66e3]" started-at="2026-07-24T19:14:57 IST" name="launch" finished-at="2026-07-24T19:15:03 IST" duration-ms="6063" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredLogout()[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@145f66e3]" started-at="2026-07-24T19:15:03 IST" name="withValidCredLogout" finished-at="2026-07-24T19:15:16 IST" duration-ms="12695" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Account and List is successful]]>
+            </line>
+            <line>
+              <![CDATA[Click on signin is successful]]>
+            </line>
+            <line>
+              <![CDATA[Email id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Password id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Login is successfully Done]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Account and List is successful]]>
+            </line>
+            <line>
+              <![CDATA[Click on signout is successful]]>
+            </line>
+            <line>
+              <![CDATA[TestCase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredLogout -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@145f66e3]" started-at="2026-07-24T19:15:16 IST" name="quit" finished-at="2026-07-24T19:15:19 IST" duration-ms="2203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC2_LoginToAmazonAndLogout -->
+      <class name="package3.EcommerceApplication.TC1_LoginToAmazon">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@4c371370]" started-at="2026-07-24T19:14:38 IST" name="launch" finished-at="2026-07-24T19:14:47 IST" duration-ms="8835" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCred()[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@4c371370]" started-at="2026-07-24T19:14:47 IST" name="withValidCred" finished-at="2026-07-24T19:14:54 IST" duration-ms="7723" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on Account and List is successful]]>
+            </line>
+            <line>
+              <![CDATA[Click on signin is successful]]>
+            </line>
+            <line>
+              <![CDATA[Email id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Password id is successfully Entered]]>
+            </line>
+            <line>
+              <![CDATA[Login is successfully Done]]>
+            </line>
+            <line>
+              <![CDATA[TestCase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCred -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@4c371370]" started-at="2026-07-24T19:14:55 IST" name="quit" finished-at="2026-07-24T19:14:57 IST" duration-ms="2214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC1_LoginToAmazon -->
+      <class name="package3.EcommerceApplication.TC3_LoginSearching">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@3023df74]" started-at="2026-07-24T19:15:19 IST" name="launch" finished-at="2026-07-24T19:15:22 IST" duration-ms="3630" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredSearching()[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@3023df74]" started-at="2026-07-24T19:15:22 IST" name="withValidCredSearching" finished-at="2026-07-24T19:15:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredSearching -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@3023df74]" started-at="2026-07-24T19:15:23 IST" name="quit" finished-at="2026-07-24T19:15:25 IST" duration-ms="2318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC3_LoginSearching -->
+    </test> <!-- Edge Test -->
+  </suite> <!-- Testing Smoke Scenario -->
+</testng-results>

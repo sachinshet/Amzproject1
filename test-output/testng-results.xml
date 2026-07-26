@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-24T17:11:56 IST" name="Testing Smoke Scenario" finished-at="2026-07-24T17:12:39 IST" duration-ms="43129">
+    <groups>
+    </groups>
+    <test started-at="2026-07-24T17:11:56 IST" name="Smoke Test" finished-at="2026-07-24T17:12:39 IST" duration-ms="43129">
+      <class name="package3.EcommerceApplication.TC2_LoginToAmazonAndLogout">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@55fe41ea]" started-at="2026-07-24T17:12:12 IST" name="launch" finished-at="2026-07-24T17:12:16 IST" duration-ms="3796" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredLogout()[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@55fe41ea]" started-at="2026-07-24T17:12:16 IST" name="withValidCredLogout" finished-at="2026-07-24T17:12:30 IST" duration-ms="14297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredLogout -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC2_LoginToAmazonAndLogout@55fe41ea]" started-at="2026-07-24T17:12:30 IST" name="quit" finished-at="2026-07-24T17:12:33 IST" duration-ms="2213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC2_LoginToAmazonAndLogout -->
+      <class name="package3.EcommerceApplication.TC1_LoginToAmazon">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@6025e1b6]" started-at="2026-07-24T17:11:56 IST" name="launch" finished-at="2026-07-24T17:12:01 IST" duration-ms="5122" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCred()[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@6025e1b6]" started-at="2026-07-24T17:12:01 IST" name="withValidCred" finished-at="2026-07-24T17:12:09 IST" duration-ms="7918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCred -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC1_LoginToAmazon@6025e1b6]" started-at="2026-07-24T17:12:10 IST" name="quit" finished-at="2026-07-24T17:12:12 IST" duration-ms="2177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC1_LoginToAmazon -->
+      <class name="package3.EcommerceApplication.TC3_LoginSearching">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@fbd1f6]" started-at="2026-07-24T17:12:33 IST" name="launch" finished-at="2026-07-24T17:12:36 IST" duration-ms="3817" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredSearching()[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@fbd1f6]" started-at="2026-07-24T17:12:36 IST" name="withValidCredSearching" finished-at="2026-07-24T17:12:36 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredSearching -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:package3.EcommerceApplication.TC3_LoginSearching@fbd1f6]" started-at="2026-07-24T17:12:37 IST" name="quit" finished-at="2026-07-24T17:12:39 IST" duration-ms="2214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- package3.EcommerceApplication.TC3_LoginSearching -->
+    </test> <!-- Smoke Test -->
+  </suite> <!-- Testing Smoke Scenario -->
+</testng-results>
